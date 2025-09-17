@@ -1,0 +1,65 @@
+/* Full screen black background */
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  background: black;
+}
+
+/* Score overlay */
+#score {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+  font-family: Arial, sans-serif;
+}
+
+/* Mobile Controls (bottom-left) */
+.controls {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+
+/* Middle row for left, down, right */
+.controls .mid {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Buttons transparent with white border + arrow */
+.controls button {
+  width: 50px;
+  height: 50px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0.5; /* almost invisible */
+  transition: opacity 0.2s;
+}
+
+/* When pressing, fade away */
+.controls button:active {
+  opacity: 0;
+}
+
+

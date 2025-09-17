@@ -1,0 +1,55 @@
+/* Full dark background */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  font-family: Arial, sans-serif;
+  color: #00ff66; /* neon green */
+}
+
+/* Info box with green border */
+.info-box {
+  border: 3px solid #00ff66;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  max-width: 500px;
+  box-shadow: 0 0 20px #00ff66;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+/* Title */
+.info-box h1 {
+  margin-bottom: 20px;
+  font-size: 36px;
+  color: #00ff66;
+  text-shadow: 0 0 10px #00ff66;
+}
+
+/* Text */
+.info-box p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* Button */
+.info-box button {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: 2px solid #00ff66;
+  background: transparent;
+  color: #00ff66;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.info-box button:hover {
+  background: #00ff66;
+  color: black;
+  box-shadow: 0 0 15px #00ff66;
+}
